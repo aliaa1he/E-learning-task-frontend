@@ -1,6 +1,6 @@
 
-# E‑Learning[Screencast from 2025-08-28 17-49-30.webm](https://github.com/user-attachments/assets/fe8410f6-1a35-4d2b-80e0-ce1d49d2238c)
- Frontend
+[Screencast from 2025-08-28 17-49-30.webm](https://github.com/user-attachments/assets/fe8410f6-1a35-4d2b-80e0-ce1d49d2238c)
+ # E‑Learning
 
 A Vite + React + Material UI app featuring a protected dashboard, responsive design, i18n (EN/AR), and basic tests.
 
